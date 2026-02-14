@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Игровая платформа</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top, #0b0b0b, #000);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 20px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  animation: fadeUp 1s ease;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 18px;
+  background: rgba(255,215,0,0.12);
+  border: 1px solid #d4af37;
+  border-radius: 30px;
+  color: #ffd700;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 52px;
+  line-height: 1.1;
+  margin-bottom: 15px;
+}
+
+.promo {
+  color: #ffd700;
+  font-weight: 600;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #bbb;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* BUTTON */
+.button {
+  display: inline-block;
+  padding: 20px 50px;
+  background: linear-gradient(135deg,#d4af37,#ffd700);
+  color: #000;
+  font-weight: 800;
+  border-radius: 60px;
+  text-decoration: none;
+  font-size: 20px;
+  transition: 0.3s ease;
+  box-shadow: 0 0 25px rgba(255,215,0,0.4);
+}
+
+.button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(255,215,0,0.7);
+}
+
+/* FEATURES */
+.features {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  margin-top: 90px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 22px;
+  padding: 25px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  animation: fadeUp 1s ease;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 90px;
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .container {
+    padding: 50px 15px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  .promo {
+    font-size: 18px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .button {
+    width: 100%;
+    padding: 18px;
+    font-size: 18px;
+  }
+
+  .features {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 420px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+  <div class="badge">🎁 Бонус для новых игроков</div>
+  <h1>Получите 15000 KZT фриспинов</h1>
+  <div class="promo">Промокод <strong>MEL222</strong></div>
+  <div class="subtitle">Современная игровая платформа с быстрыми выплатами и круглосуточной поддержкой.</div>
+  <a href="https://mellgamies.cc/r/830d48d226f11eba3f9d25e969f0c8c8" class="button">ПОЛУЧИТЬ 15000 KZT</a>
+</div>
+
+<div class="features">
+  <div class="card">⚡ Моментальные выплаты</div>
+  <div class="card">🎮 Тысячи игр</div>
+  <div class="card">📱 Играй с телефона</div>
+  <div class="card">✅Лицензированное казино</div>
+</div>
+
+<div class="footer">
+  18+ Играйте ответственно<br>
+  Все бонусы носят ознакомительный характер
+</div>
+
+</div>
+
+</body>
+</html>
